@@ -1,0 +1,123 @@
+/* Hand-drawn, colorful look for every page.
+   Fonts and base colors are in .streamlit/config.toml. */
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+:root {
+    --pencil: #111111;
+    --blue:   #00A2E8;
+    --red:    #ED1C24;
+    --green:  #22B14C;
+    --orange: #FF7F27;
+    --purple: #A349A4;
+    --pink:   #FFAEC9;
+    --sky:    #99D9EA;
+    --lime:   #B5E61D;
+    /* straight, neat outlines */
+    --wobbly: 6px;
+    --scribble: 'Indie Flower', 'Comic Sans MS', cursive;
+}
+
+[data-testid="stHeader"] { background: transparent; }
+
+/* ---------- headings: extra scribbly */
+h1, h2, h3 { font-family: var(--scribble) !important; font-weight: 700 !important; }
+
+/* ---------- every button: colored box with a pencil outline */
+.stButton button, .stFormSubmitButton button {
+    border: 3px solid var(--pencil) !important;
+    border-radius: var(--wobbly) !important;
+    color: var(--pencil) !important;
+    background: var(--orange);
+    box-shadow: 3px 3px 0 var(--pencil);
+    transition: transform .1s;
+}
+.stButton button:hover, .stFormSubmitButton button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+.stButton button:active { box-shadow: none; transform: translate(3px, 3px); }
+.stButton button p, .stFormSubmitButton button p {
+    font-family: var(--scribble) !important;
+    font-size: 1.25rem; font-weight: 700;
+}
+[data-testid="stBaseButton-primary"]               { background: var(--green) !important; }
+.stFormSubmitButton button                         { background: var(--lime) !important; }
+
+/* ---------- name / password form: a light-blue card */
+[data-testid="stForm"] {
+    background: var(--sky);
+    border: 3px solid var(--pencil) !important;
+    border-radius: var(--wobbly);
+    box-shadow: 5px 5px 0 var(--pencil);
+}
+[data-testid="stTextInput"] [data-baseweb="input"] {
+    background: #fff;
+    border: 2.5px solid var(--pencil) !important;
+    border-radius: var(--wobbly);
+}
+[data-testid="stTextInput"] input { background: #fff; font-size: 1.1rem; }
+
+/* ---------- number boxes (points, status, duration...): sticky notes */
+[data-testid="stMetric"] {
+    border: 3px solid var(--pencil);
+    border-radius: var(--wobbly);
+    padding: 10px 16px;
+    box-shadow: 4px 4px 0 var(--pencil);
+    background: var(--pink);
+}
+[data-testid="stColumn"]:nth-child(1) [data-testid="stMetric"] { background: var(--sky);   }
+[data-testid="stColumn"]:nth-child(2) [data-testid="stMetric"] { background: var(--pink);  }
+[data-testid="stColumn"]:nth-child(3) [data-testid="stMetric"] { background: var(--lime);  }
+[data-testid="stMetricValue"] { font-family: var(--scribble) !important; font-weight: 700; }
+
+/* ---------- messages (focused / warning / error) */
+[data-testid="stAlert"] > div {
+    border: 3px solid var(--pencil);
+    border-radius: var(--wobbly);
+    box-shadow: 4px 4px 0 var(--pencil);
+}
+
+/* ---------- camera picture: taped-on photo */
+[data-testid="stImage"] img {
+    border: 5px solid var(--pencil);
+    border-radius: var(--wobbly);
+}
+
+/* ---------- leaderboard table */
+[data-testid="stTable"] table {
+    border: 3px solid var(--pencil) !important;
+    background: #fff;
+}
+[data-testid="stTable"] th {
+    background: var(--purple) !important;
+    color: #fff !important;
+    font-family: var(--scribble) !important;
+}
+[data-testid="stTable"] td, [data-testid="stTable"] th { border: 1.5px dashed var(--pencil) !important; }
+[data-testid="stTable"] tr:nth-child(1) td { background: #FFC90E; }   /* gold  */
+[data-testid="stTable"] tr:nth-child(2) td { background: #E0E0E0; }   /* silver */
+[data-testid="stTable"] tr:nth-child(3) td { background: #E8A86B; }   /* bronze */
+
+/* ---------- dividers: a scribbled pencil line */
+hr { border: none !important; border-top: 3px dashed var(--pencil) !important; }
+
+/* ---------- start page */
+.pencil-title {
+    font-family: var(--scribble);
+    font-size: 4.5rem; font-weight: 700; color: var(--pencil); text-align: center;
+    margin: 12vh 0 1.5rem 0;
+}
+/* small plain-text description pinned to the bottom of the start page */
+.page-footer {
+    position: fixed; left: 0; right: 0; bottom: 14px;
+    text-align: center; padding: 0 1rem;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    font-size: 0.8rem; color: #444;
+}
+.st-key-go_participant button, .st-key-go_admin button {
+    height: 230px; width: 100%;
+    box-shadow: 6px 6px 0 var(--pencil);
+}
+.st-key-go_participant button { background: var(--blue) !important; }
+.st-key-go_admin button       { background: var(--red)  !important; }
+.st-key-go_participant button p, .st-key-go_admin button p { font-size: 2.8rem; }

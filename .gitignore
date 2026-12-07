@@ -1,0 +1,16 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local database (contains student data; the app creates a fresh one on first run)
+focus.db
+
+# YOLO model weights (downloaded automatically by ultralytics on first run)
+*.pt
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db

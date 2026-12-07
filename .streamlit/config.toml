@@ -1,0 +1,13 @@
+# Hand-drawn look for the whole app (colors from MS Paint's palette).
+[theme]
+base = "light"
+backgroundColor = "#FFFF99"           # yellow paper
+secondaryBackgroundColor = "#FFE680"
+textColor = "#111111"                 # pencil black
+primaryColor = "#ED1C24"              # red
+borderColor = "#111111"
+showWidgetBorder = true
+# Clear pencil-style handwriting everywhere.
+font = "Indie Flower:https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap, cursive"
+headingFont = "Indie Flower:https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap, cursive"
+baseFontSize = 19
