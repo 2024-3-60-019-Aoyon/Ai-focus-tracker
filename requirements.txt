@@ -1,0 +1,19 @@
+I'll look at your 5 clips first.
+
+Short answer: your aim is not the main problem. Your positioning and crosshair are. You can clearly win fights. In one clip you got an **ACE** with the Vandal on A site, so the skill is there.
+
+**What you're doing wrong (from the clip where you die after the plant on A site):**
+
+1. **Your crosshair is on the wall, not on the angle.** For several seconds you stand right next to a wall and aim at it from very close. When an enemy comes out, you have to move your whole aim before you can shoot, and they shoot first. Keep your crosshair at head height, on the spot where an enemy will step out.
+
+2. **You keep spinning around.** You turn left, right and back again over and over. Each turn leaves one angle open, and you end up watching nothing properly. After the plant, pick ONE angle (or one small spot that covers two) and hold it.
+
+3. **You stay on site after your team dies.** Your teammates go down and you end up in a 1v3, standing on site with no cover around you. In a post-plant you don't need kills. Go somewhere hidden, watch the spike, and play for time.
+
+4. **You throw Leer, then walk out wide.** The Leer is good, but then you peek far out into the open and die. Throw Leer, then do a quick jiggle peek from cover, and only fight when they're blinded.
+
+5. **You're playing Reyna like a lurker who waits around.** Reyna gets stronger when she gets her first kill early (she heals and gets invisible). Take one fight early with your team close by, then use Dismiss to get out. Don't be the last one standing alone.
+
+**One thing to fix first:** crosshair placement. Before every corner, ask yourself where their head will appear, and put your crosshair there before you walk past.
+
+One caveat: I only looked at still frames from the clips, not every frame, so small details may be missed. If you send a clip of a duel you lost at full speed, I can look at your aim and movement on their own (strafing, shooting while running).
